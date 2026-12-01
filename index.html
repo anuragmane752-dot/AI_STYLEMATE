@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AI StyleMate — Warm Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#fff8f5",
+            "surface-dim": "#e0d8d5",
+            "surface-bright": "#fff8f5",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#faf2ee",
+            "surface-container": "#f4ece8",
+            "surface-container-high": "#eee7e3",
+            "surface-container-highest": "#e9e1dd",
+            "surface-variant": "#e9e1dd",
+            "background": "#fff8f5",
+            "on-background": "#1e1b19",
+            "on-surface": "#1e1b19",
+            "on-surface-variant": "#50453d",
+            "inverse-surface": "#33302d",
+            "inverse-on-surface": "#f7efeb",
+            "outline": "#82756c",
+            "outline-variant": "#d4c3b9",
+            "surface-tint": "#7a573b",
+            "primary": "#775538",
+            "on-primary": "#ffffff",
+            "primary-container": "#926d4f",
+            "on-primary-container": "#fffbff",
+            "inverse-primary": "#ebbe9b",
+            "primary-fixed": "#ffdcc2",
+            "primary-fixed-dim": "#ebbe9b",
+            "on-primary-fixed": "#2d1602",
+            "on-primary-fixed-variant": "#5f4025",
+            "secondary": "#78583b",
+            "on-secondary": "#ffffff",
+            "secondary-container": "#fdd2ae",
+            "on-secondary-container": "#79583c",
+            "secondary-fixed": "#ffdcc0",
+            "secondary-fixed-dim": "#e9bf9c",
+            "on-secondary-fixed": "#2c1602",
+            "on-secondary-fixed-variant": "#5e4126",
+            "tertiary": "#615b56",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#7a736e",
+            "on-tertiary-container": "#fffbff",
+            "tertiary-fixed": "#eae1da",
+            "tertiary-fixed-dim": "#cdc5be",
+            "on-tertiary-fixed": "#1f1b17",
+            "on-tertiary-fixed-variant": "#4b4641",
+            "error": "#ba1a1a",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a"
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            'atelier-sm': '0 4px 20px -2px rgba(28, 25, 23, 0.04), 0 2px 6px -1px rgba(28, 25, 23, 0.02)',
+            'atelier-lg': '0 20px 35px -8px rgba(162, 123, 92, 0.14), 0 6px 12px -4px rgba(28, 25, 23, 0.04)'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-surface font-sans text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-fixed min-h-screen flex flex-col">
+  <!-- App Shell Root -->
+  <div id="app" class="flex flex-col min-h-screen"></div>
+
+  <!-- Global Toast -->
+  <div id="toastNotification" class="fixed bottom-24 md:bottom-8 left-1/2 -translate-x-1/2 z-[80] bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full text-[13px] font-semibold tracking-wide flex items-center gap-2 shadow-atelier-lg transition-all duration-300 opacity-0 pointer-events-none translate-y-3">
+    <span id="toastIcon" class="material-symbols-outlined text-[18px] text-primary-fixed-dim">check_circle</span>
+    <span id="toastMessage">Saved</span>
+  </div>
+
+  <!-- Global Modal Root -->
+  <div id="modalRoot" class="fixed inset-0 z-[70] hidden items-end md:items-center justify-center bg-inverse-surface/45 backdrop-blur-sm p-0 md:p-6"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
+  <script src="./js/env.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
