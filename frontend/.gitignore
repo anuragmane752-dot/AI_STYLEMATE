@@ -1,0 +1,18 @@
+# Python / Virtualenv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment & Secrets
+backend/.env
+frontend/.env
+
+# Local Database & User Uploads (keep .env.example and seed assets)
+backend/ai_stylemate.db
+backend/uploads/user_*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

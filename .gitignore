@@ -16,3 +16,5 @@ backend/uploads/user_*
 .DS_Store
 Thumbs.db
 .vscode/
+frontend/.git-backup-frontend/
+frontend/backend/
