@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
 
     DATABASE_URL: str = "sqlite:///./ai_stylemate.db"
-    CORS_ORIGINS: str = "http://localhost:3000,http://localhost:5173,http://localhost:4173"
+    CORS_ORIGINS: str = "http://localhost:3000,http://localhost:5173,http://localhost:4173,https://ai-stylemate-frontend.onrender.com"
 
     UPLOAD_DIR: str = "uploads"
     MAX_UPLOAD_SIZE_MB: int = 5
