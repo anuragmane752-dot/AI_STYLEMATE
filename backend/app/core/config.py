@@ -61,3 +61,4 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+git remote set-url origin https://github.com/YOUR-USERNAME/AI-StyleMate.git
